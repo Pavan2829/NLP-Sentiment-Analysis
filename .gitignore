@@ -13,9 +13,9 @@ venv/
 # Dataset
 data/
 
-# Trained model files
-models/*.pkl
-models/*.joblib
+# Keep trained models available for Streamlit deployment
+# models/*.pkl
+# models/*.joblib
 
 # Secrets
 .env
