@@ -78,6 +78,20 @@ NLP-Sentiment-Analysis/
 
 Note: The trained model files must be generated or obtained separately and placed in the `models/` folder before running the application.
 
+
+
+## 📸 Application Screenshots
+
+### 1. Home Page
+![Application Home Page](screenshots/home.png)
+
+### 2. Individual Sentiment Prediction
+![Individual Prediction](screenshots/individual_prediction.png)
+
+### 3. Batch Sentiment Prediction
+![Batch Prediction](screenshots/batch_prediction.png)
+
+
 ## Author
 **Pavan Kumar Jangala**
 
