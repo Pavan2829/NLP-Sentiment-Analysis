@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Trained model files
+models/*.pkl
+models/*.joblib
+
+# Secrets
+.env
+
+# Saved model artifacts
+notebooks/saved_models/
