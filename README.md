@@ -79,7 +79,6 @@ NLP-Sentiment-Analysis/
 Note: The trained model files must be generated or obtained separately and placed in the `models/` folder before running the application.
 
 
-
 ## 📸 Application Screenshots
 
 ### 1. Home Page
@@ -90,6 +89,14 @@ Note: The trained model files must be generated or obtained separately and place
 
 ### 3. Batch Sentiment Prediction
 ![Batch Prediction](screenshots/batch_prediction.png)
+
+
+## 🚀 Live Demo
+
+Try the application here:
+
+https://samsung-review-sentiment.streamlit.app/
+
 
 
 ## Author
